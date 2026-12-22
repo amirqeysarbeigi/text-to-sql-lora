@@ -1,0 +1,115 @@
+{
+  "base": {
+    "steps": 0,
+    "trainable": 0,
+    "validation": [
+      54,
+      150
+    ]
+  },
+  "all_r16_600": {
+    "steps": 600,
+    "trainable": 8798208,
+    "validation": [
+      126,
+      150
+    ],
+    "rank": 16,
+    "alpha": 32,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "batch": 8,
+    "accumulation": 2,
+    "mode": "lora"
+  },
+  "all_r8_600": {
+    "steps": 600,
+    "trainable": 4399104,
+    "validation": [
+      126,
+      150
+    ],
+    "rank": 8,
+    "alpha": 16,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "batch": 8,
+    "accumulation": 2,
+    "mode": "lora"
+  },
+  "attn_r16_600": {
+    "steps": 600,
+    "trainable": 2162688,
+    "validation": [
+      127,
+      150
+    ],
+    "rank": 16,
+    "alpha": 32,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "batch": 8,
+    "accumulation": 2,
+    "mode": "lora",
+    "test": [
+      248,
+      300
+    ]
+  },
+  "lora_main": {
+    "steps": 300,
+    "trainable": 2162688,
+    "validation": [
+      124,
+      150
+    ],
+    "rank": 16,
+    "alpha": 32,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "batch": 16,
+    "accumulation": 1,
+    "mode": "lora"
+  },
+  "qlora_main": {
+    "steps": 300,
+    "trainable": 2162688,
+    "validation": [
+      121,
+      150
+    ],
+    "rank": 16,
+    "alpha": 32,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ],
+    "batch": 16,
+    "accumulation": 1,
+    "mode": "qlora"
+  }
+}
